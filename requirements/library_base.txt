@@ -35,6 +35,6 @@ pyproj==2.6.1
 psycopg2==2.8.4
 raven==6.0.0
 rdflib==6.3.2
-requests==2.17.3
+requests==2.33.0
 sparqlwrapper==2.0.0
 webcolors==1.7
